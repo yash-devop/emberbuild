@@ -153,3 +153,11 @@ public/              Static assets (images, icons, fonts)
   3. Ask the user clarifying questions if anything is ambiguous (target keywords, business name, location, schema type, preferred URLs, etc.).
   4. Wait for the user's approval before proceeding. Only proceed after receiving explicit approval (e.g., "yes", "approve", "go ahead").
 - Do not assume default SEO values. Confirm all business-specific details with the user first.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
