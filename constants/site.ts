@@ -18,10 +18,10 @@ export const socialPreview = {
   description:
     "We design and build premium, high-converting websites for businesses ready to grow online.",
   image: {
-    url: "/images/open-graph/variant-1.png",
+    url: "/images/open-graph/variant-3.webp",
     width: 1200,
     height: 630,
-    type: "image/png",
+    type: "image/webp",
     alt: "EmberBuild — premium websites built for growth",
   },
 } as const
