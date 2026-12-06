@@ -52,7 +52,7 @@ export function CtaSection() {
             alt=""
             fill
             sizes="(min-width: 1204px) 1204px, 100vw"
-            className="object-cover brightness-75"
+            className="object-cover brightness-50"
           />
 
           <motion.div
