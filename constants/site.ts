@@ -9,7 +9,7 @@ export const site = {
   phone: phoneNumbers[0],
   phoneNumbers,
   description:
-    "Emberbuild is a Mumbai-based design and development studio building thoughtful, high-performing websites for growing businesses.",
+    "Emberbuild is a Navi Mumbai-based design and development studio building thoughtful, high-performing websites for growing businesses.",
   emails: ["yashkamble.dev@gmail.com", "baile.aditi@gmail.com"],
 } as const
 

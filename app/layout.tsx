@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "EmberBuild - Web Design & Development Agency in Mumbai",
+  title: "EmberBuild - Web Design & Development Studio in Navi Mumbai",
   description:
-    "EmberBuild designs modern, high-performing websites for growing businesses in Mumbai and across India. Build a stronger online presence.",
+    "EmberBuild designs modern, high-performing websites for growing businesses in Navi Mumbai and across India. Build a stronger online presence.",
   alternates: {
     canonical: "/",
   },

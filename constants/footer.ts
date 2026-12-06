@@ -29,7 +29,7 @@ export type FooterColumn = {
 export const footer = {
   wordmark: "emberbuild.",
   tagline:
-    "Independent web design & development studio based in Mumbai, India.",
+    "Independent web design & development studio based in Navi Mumbai, India.",
   copyright: "Emberbuild. All rights reserved.",
   socials: [
     { label: "X", href: "https://twitter.com/yash_devop/", icon: "x" },
