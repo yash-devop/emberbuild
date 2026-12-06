@@ -7,7 +7,7 @@ import { IconArrowRight, IconCalendar, type Icon } from "@tabler/icons-react";
 import { motion, useInView, useReducedMotion } from "motion/react";
 
 import { Container } from "@/components/layout/container";
-import { Wordmark } from "@/components/layout/wordmark";
+import { Wordmark } from "@/components/icons/wordmark";
 import { Button } from "@/components/ui/button";
 import { cta, type CtaActionIcon, type CtaActionTone } from "@/constants/cta";
 import { cn } from "@/lib/utils";
@@ -63,7 +63,7 @@ export function CtaSection() {
             className="relative flex min-h-[420px] flex-col justify-between gap-16 p-8 sm:p-12 lg:min-h-[494px]"
           >
             <motion.div variants={itemVariants} className="w-fit">
-              <Wordmark className="text-xl text-white" />
+              <Wordmark surface="dark" className="h-7 w-fit" />
             </motion.div>
 
             <motion.div

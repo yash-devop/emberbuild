@@ -4,7 +4,7 @@ import { io } from "next/cache";
 import { IconBrandLinkedin, IconBrandX, type Icon } from "@tabler/icons-react";
 
 import { Container } from "@/components/layout/container";
-import { Wordmark } from "@/components/layout/wordmark";
+import { Wordmark } from "@/components/icons/wordmark";
 import {
   footer,
   type FooterLinkItem,
@@ -75,7 +75,7 @@ export function SiteFooter() {
       <Container className="flex flex-col gap-10 py-12 md:flex-row md:items-start md:justify-between md:gap-16 lg:py-16">
         <div className="flex flex-col gap-7">
           <div className="flex flex-col gap-3">
-            <Wordmark className="text-xl" />
+            <Wordmark surface="light" className="h-6 w-fit" />
             <p className="max-w-xs text-sm text-[#515151]">{footer.tagline}</p>
           </div>
 

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { IconMenu2, IconPhone, IconX } from "@tabler/icons-react";
 
-import { Wordmark } from "@/components/layout/wordmark";
+import { Wordmark } from "@/components/icons/wordmark";
 import { Button } from "@/components/ui/button";
 import { headerCta, navLinks } from "@/constants/nav";
 import { cn } from "@/lib/utils";
@@ -53,7 +53,7 @@ export function SiteHeader() {
       >
         <div className="flex items-center justify-between gap-4 py-1.5 sm:py-2.5 pr-3 pl-5">
           <Link href="#top" aria-label="Emberbuild - home">
-            <Wordmark />
+            <Wordmark surface="dark" className="h-5.5 w-fit" />
           </Link>
 
           <ul className="hidden items-center gap-7 md:flex">
