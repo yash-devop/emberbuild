@@ -23,6 +23,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: [],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     url: site.url,
